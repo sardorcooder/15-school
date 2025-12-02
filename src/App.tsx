@@ -1,0 +1,30 @@
+import About from "./components/About";
+import Careers from "./components/Careers";
+import Feedback from "./components/Feedback";
+import Footer from "./components/Footer";
+import Header from "./components/Header";
+import Main from "./components/Main";
+import StudentLife from "./components/StudentLife";
+import Team from "./components/Team";
+import "./css/normalize.css";
+import "./main.scss";
+
+const App = () => {
+  return (
+    <div id="root">
+      <Header />
+      <hr className="rule" />
+      <Main />
+      <div className="container">
+        <About />
+      </div>
+      <Team />
+      <StudentLife />
+      <Careers />
+      <Feedback />
+      <Footer />
+    </div>
+  );
+};
+
+export default App;
